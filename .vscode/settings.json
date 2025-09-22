@@ -3,5 +3,13 @@
     "source.fixAll": "explicit",
     "source.organizeImports": "explicit",
     "source.sortMembers": "explicit"
-  }
+},
+"workbench.colorCustomizations": {
+    "editor.lineHighlightBackground": "#1073cf2d",
+    "editor.lineHighlightBorder": "#9fced11f",
+    "editorGroup.border": "#00000000",
+    "activityBar.background": "#2F2F01",
+    "titleBar.activeBackground": "#424201",
+    "titleBar.activeForeground": "#FEFEBC"
+}
 }
